@@ -1,0 +1,12 @@
+import SwiftUI
+import UIKit
+
+// Backwards-compatible UIVisualEffectView wrapper
+struct VisualEffectBlur: UIViewRepresentable {
+    var style: UIBlurEffect.Style
+
+    func makeUIView(context: Context) -> UIVisualEffectView {
+        UIVisualEffectView(effect: UIBlurEffect(style: style))
+    }
+    func updateUIView(_ view: UIVisualEffectView, context: Context) {}
+}
